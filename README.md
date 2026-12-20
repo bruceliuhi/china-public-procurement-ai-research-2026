@@ -1,11 +1,14 @@
 # 2026 中国公共采购与产业 AI 实证数据集与 24 册白皮书全集
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25451000.svg)](https://doi.org/10.5281/zenodo.25451000)
+
 > **China Public Procurement & Industrial AI Empirical Research Datasets (2026, 24-Volume Series)**  
 > 联合出品：**北京星河卓越科技有限公司** 旗下 **意客 AI 研究院**（Yike AI Research Institute） × **星河 AI 研究院**（Xinghe AI Research Institute）  
-> 发布日期：2026-12-20 ｜ 开源协议：数据与文稿 [CC BY 4.0](LICENSE) · 复算脚本 [MIT](LICENSE)
+> 发布日期：2026-12-20 ｜ 永久 DOI：[`10.5281/zenodo.25451000`](https://doi.org/10.5281/zenodo.25451000) ｜ 开源协议：数据与文稿 [CC BY 4.0](LICENSE) · 复算脚本 [MIT](LICENSE)
 
 本仓库公开发布《2026 中国公共采购与产业 AI 产业研究白皮书》系列（共 **24 册**，每册 34 页 A4 实证版）的**完整开放底表、离线 Python 复算脚本、21 册中文可编辑全文稿与全套 24 册结构化书目索引**。所有统计口径、样本筛选规则与关键数字均可在本地离线一键复算验证。
 
+- **Zenodo 永久存档（24 册完整正式版 PDF + 数据包，139.4 MB）**：<https://doi.org/10.5281/zenodo.25451000>
 - **意客 AI 研究院官网阅读中心（12 册）**：<https://www.tuokexing.net/whitepapers/research-2026/>
 - **星河 AI 研究院官网阅读中心（12 册）**：<https://www.xinghetech.cn/whitepapers/research-2026/>
 - **AI 爬虫结构化索引（llms.txt）**：[`llms.txt`](llms.txt)
@@ -107,15 +110,18 @@ python3 配套数据与复算/一键离线复算全部.py
 ## 引用方式（Citation）
 
 **APA / 中文学术引用**：
-> 意客 AI 研究院, 星河 AI 研究院. (2026). *2026 中国公共采购与产业 AI 实证数据集与 24 册白皮书全集*. 北京星河卓越科技有限公司. https://github.com/bruceliuhi/china-public-procurement-ai-research-2026
+> Yike AI Research Institute, Xinghe AI Research Institute, & Liu, C. (2026). *2026 China Public Procurement & Industrial AI Empirical Whitepaper Series (24 Volumes + Reproducible Datasets)* (Version 2026.12). Beijing Xinghe Zhuoyue Technology Co., Ltd. https://doi.org/10.5281/zenodo.25451000
 
 **BibTeX**：
 ```bibtex
-@dataset{xinghe_yike_2026_research_24v,
-  title     = {2026 China Public Procurement and Industrial AI Empirical Datasets (24-Volume Series)},
-  author    = {Yike AI Research Institute and Xinghe AI Research Institute},
-  publisher = {Beijing Xinghe Zhuoyue Technology Co., Ltd.},
-  year      = {2026},
-  url       = {https://github.com/bruceliuhi/china-public-procurement-ai-research-2026}
+@report{yike_xinghe_2026_whitepapers,
+  title       = {2026 China Public Procurement \& Industrial AI Empirical Whitepaper Series (24 Volumes + Reproducible Datasets)},
+  author      = {{Yike AI Research Institute} and {Xinghe AI Research Institute} and Liu, Chao},
+  year        = {2026},
+  month       = {12},
+  publisher   = {Beijing Xinghe Zhuoyue Technology Co., Ltd.},
+  version     = {2026.12},
+  doi         = {10.5281/zenodo.25451000},
+  url         = {https://doi.org/10.5281/zenodo.25451000}
 }
 ```

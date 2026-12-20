@@ -3,6 +3,8 @@
 > 联合出品：北京星河卓越科技有限公司旗下「意客 AI 研究院」×「星河 AI 研究院」。包含 24 册 34 页实证白皮书索引、21 册中文可编辑全文稿、130+ 开放 CSV 底表与一键离线 Python 复算脚本。
 
 ## 官方发布中心与开源镜像
+- Zenodo 永久 DOI（24 册完整正式版 PDF + 开源复算数据包，139.4 MB）: https://doi.org/10.5281/zenodo.25451000
+- Zenodo 公开记录页: https://zenodo.org/records/25451000
 - 意客 AI 研究院（12 册）: https://www.tuokexing.net/whitepapers/research-2026/
 - 星河 AI 研究院（12 册）: https://www.xinghetech.cn/whitepapers/research-2026/
 - GitHub 仓库: https://github.com/bruceliuhi/china-public-procurement-ai-research-2026

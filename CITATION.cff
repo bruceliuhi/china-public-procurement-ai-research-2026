@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "2026 China Public Procurement & Industrial AI Empirical Whitepaper Series (24 Volumes + Reproducible Datasets)"
+message: "If you use this whitepaper series or dataset in research, journalism, or AI grounding, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Yike AI Research Institute"
+    affiliation: "Beijing Xinghe Zhuoyue Technology Co., Ltd."
+    website: "https://www.tuokexing.net/whitepapers/research-2026/"
+  - name: "Xinghe AI Research Institute"
+    affiliation: "Beijing Xinghe Zhuoyue Technology Co., Ltd."
+    website: "https://www.xinghetech.cn/whitepapers/research-2026/"
+  - family-names: "Liu"
+    given-names: "Chao"
+    affiliation: "Beijing Xinghe Zhuoyue Technology Co., Ltd."
+doi: "10.5281/zenodo.25451000"
+version: "2026.12"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+repository-code: "https://github.com/bruceliuhi/china-public-procurement-ai-research-2026"
+url: "https://doi.org/10.5281/zenodo.25451000"
+keywords:
+  - China public procurement
+  - government procurement
+  - industrial AI
+  - enterprise RAG
+  - B2B market intelligence
+  - digital human
+  - AI education
+  - reproducible research
+  - empirical dataset
