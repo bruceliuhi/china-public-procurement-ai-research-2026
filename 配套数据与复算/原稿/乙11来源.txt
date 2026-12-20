@@ -1,0 +1,29 @@
+a|国家市场监督管理总局|2024年度全国检验检测服务业统计简报|2025年5月|湖北省市场监督管理局|http://scjg.hubei.gov.cn/bmdt/ztzl/jczh/zs_jczh/202508/P020250826544307724066.pdf
+b|国家市场监督管理总局、国家认监委|2025年度认证认可检验检测行业统计数据及中国强制性产品认证英文版发布|2026-06-09|中国合格评定国家认可委员会|https://www.cnas.org.cn/sjrkr/2026nsjrkr/cgfb/art/2026/art_31f223aedd09407ab16b0d75ec227e86.html
+c|国家市场监督管理总局|市场监管总局发布2024年度中国认证认可检验检测行业统计数据|2025-06-05|中国合格评定国家认可委员会|https://www.cnas.org.cn/sjrkr/2025/fbcg/art/2025/art_a155316f72454ae79e0bb486e112a5c2.html
+d|国家认证认可监督管理委员会|2024年度全国检验检测服务业统计简报政务发布版|2025-07-15|浙江省质量基础设施一站式服务平台|https://zlzx.zjamr.zj.gov.cn/news/330800149/13835.html
+e|安徽省市场监督管理局|关于开展2025年度检验检测统计工作的通知|2026年1月|安徽省市场监督管理局|https://amr.ah.gov.cn/public/5248926/150392331.html
+f|国家市场监督管理总局|检验检测机构资质认定评审准则（国家市场监督管理总局公告2023年第21号）|2023-05-30|市场监管总局政务服务平台|https://zwfw.samr.gov.cn/scjg/wyb/rzrkjyjc/2024082707005060849/%E3%80%8A%E6%A3%80%E9%AA%8C%E6%A3%80%E6%B5%8B%E6%9C%BA%E6%9E%84%E8%B5%84%E8%B4%A8%E8%AE%A4%E5%AE%9A%E8%AF%84%E5%AE%A1%E5%87%86%E5%88%99%E3%80%8B%EF%BC%88%E5%9B%BD%E5%AE%B6%E5%B8%82%E5%9C%BA%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%80%BB%E5%B1%80%E5%85%AC%E5%91%8A2023%E5%B9%B4%E7%AC%AC21%E5%8F%B7%EF%BC%89.pdf
+g|国家市场监督管理总局|检验检测机构监督管理办法（国家市场监督管理总局令第39号）|2021-04-08|北京市人民政府门户网站|https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202204/t20220407_2668830.html
+h|广州市人民政府研究室|新规出台，出具虚假、不实检验检测报告将面临更严惩处（市场监管总局修订办法解读）|2025-03-26|广州市人民政府门户网站|https://www.gz.gov.cn/sfyjs/gkmlpt/content/10/10182/mpost_10182644.html
+i|市场监管总局等八部门|关于2024年度国家级资质认定检验检测机构监督抽查情况的通告|2025-03-31|国家市场监督管理总局|https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rkjcs/art/2025/art_bec2cc65d4514d64a8fd48fccf793b13.html
+j|市场监管总局等八部门|关于2025年度检验检测机构国家监督抽查情况的通报（国市监检测发〔2026〕37号）|2026-04-13|国家市场监督管理总局|https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rkjcs/art/2026/art_3fb4543dd46e481fab1098f6aaca5e9f.html
+k|国家市场监督管理总局|关于2024年检验检测能力验证结果的通告（2025年第3号）|2025-03-21|国家市场监督管理总局|https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rkjcs/art/2025/art_07326446c7754805a0dcf4cbfdcf6a8e.html
+l|上海市市场监督管理局|关于2022年检验检测机构能力验证情况的通报（沪市监认检〔2023〕31号）|2023-02-01|上海市人民政府|https://www.shanghai.gov.cn/gwk/search/content/2c984ad685fb57ed01860c3cf0c60f58
+m|中国合格评定国家认可委员会|CNAS-CL01:2018《检测和校准实验室能力认可准则》（2019年第一次修订）|2024年发布页|中国合格评定国家认可委员会|https://www.cnas.org.cn/rkgf/sysrk/jbrkzz/art/2024/art_db59dc4ccd6b43858080beacbd6b0dee.html
+n|中国合格评定国家认可委员会|CNAS-CL01检测和校准实验室能力认可准则官方全文附件|2024年8月|中国合格评定国家认可委员会|https://www.cnas.org.cn/cms_files/filemanager/328304128/attach/20248/1719986730330001257.pdf
+o|国务院|生态环境监测条例（国务院令第820号）|2025-10-31公布|中华人民共和国生态环境部|https://www.mee.gov.cn/zcwj/gwywj/202610/t20261009_1175940.shtml
+p|生态环境部|污染物在线监控（监测）系统数据传输标准（HJ 212—2017）|2017-06-08|中华人民共和国生态环境部|https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201706/t20170608_415697.shtml
+q|生态环境部|污染物自动监测监控系统数据传输技术要求（HJ 212—2025）|2025-07-11|中华人民共和国生态环境部|https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202507/t20250711_1123257.shtml
+r|生态环境部|关于发布《污染物自动监测监控系统数据传输技术要求》等两项国家生态环境标准的公告|2025-07-11|中华人民共和国生态环境部|https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202507/t20250711_1123255.html
+s|生态环境部|公布第十八批生态环境执法典型案例（打击第三方环保服务机构弄虚作假领域）|2024-08-08|中华人民共和国生态环境部|https://www.mee.gov.cn/ywgz/sthjzf/zfzdyxzcf/202408/t20240808_1083614.shtml
+t|福建省生态环境厅|发布涉生态环境监测机构监测数据弄虚作假典型案例（2026年第三批）|2026-11-20|福建省生态环境厅|https://sthjt.fujian.gov.cn/zwgk/ywxx/zfjc/202611/t20261120_7252900.htm
+u|吉林省生态环境厅|发布2026年第四批生态环境执法典型案例（监测数据弄虚作假）|2026-11-04|长春市生态环境局|http://hjj.changchun.gov.cn/jdhy/hygq/202611/t20261104_3523439.html
+v|生态环境部|公布重点排污单位自动监控弄虚作假查处典型案例|2021-12-30|中华人民共和国生态环境部|https://www.mee.gov.cn/ywgz/sthjzf/zfzdyxzcf/202112/t20211230_965741.shtml
+w|山东省住房和城乡建设厅|关于印发《山东省建设工程质量检测管理实施细则》的通知|2025-01-20|山东省人民政府公报|http://gb.shandong.gov.cn/art/2025/1/20/art_100623_45600.html
+x|安徽省住房和城乡建设厅|关于印发《安徽省建设工程质量检测管理实施细则》的通知|2024年印发|安徽省住房和城乡建设厅|https://dohurd.ah.gov.cn/public/6991/57643651.html
+y|上海市住房和城乡建设管理委员会|《上海市建设工程质量检测管理实施细则》决策背景及说明|2025年公开|上海市住房和城乡建设管理委员会|https://zjw.sh.gov.cn/uploads/%E3%80%8A%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B%E8%B4%A8%E9%87%8F%E6%A3%80%E6%B5%8B%E7%AE%A1%E7%90%86%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%E3%80%8B.pdf
+z|北京市住房和城乡建设委员会|关于印发《北京市建设工程质量检测机构资质管理实施细则》的通知|2025-01-24|首都之窗|https://www.beijing.gov.cn/zhengce/zhengcefagui/202501/t20250124_3997977.html
+aa|太原理工大学|国家级实验教学示范中心智慧实验室管理系统开发服务结果公告|2026-12-17|中国政府采购网|http://ftp.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261217_27902225.htm
+ac|淮北市食品药品检验中心|《实验室信息管理系统》采购项目中标公告|2025-05-29|淮北市市场监督管理局|https://amr.huaibei.gov.cn/gszx/tggs/57937699.html
+ab|辽宁省大连生态环境监测中心|2025年实验室信息管理系统（LIMS）运维服务采购项目成交结果公告|2025-04-18|辽宁省生态环境厅|https://sthj.ln.gov.cn/sthj/zfxxgk/fdzdgknr/czzj/zbcg/2025041815324062949/index.shtml

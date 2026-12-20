@@ -1,0 +1,25 @@
+﻿来源编号,基准或实验,业务场景,任务数,指标口径,通过率百分数,未通过率百分数,软件业专技兜底临界耗时倍,制造业专技兜底临界耗时倍,测算假设说明,原始定位,直接网址
+y,τ-bench零售履约(GPT-4o单次),零售订单退换改址(含规则提示),115,单次端到端写库正确率pass^1,61.2,38.8,0.9084,1.0654,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1与Table 2，gpt-4o retail pass^1,https://arxiv.org/abs/2406.12045
+y,τ-bench零售履约(GPT-4o去规则),零售订单退换改址(移除规则提示),115,无系统规则提示单次正确率pass^1,56.8,43.2,0.7572,0.8881,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 3，gpt-4o retail去掉规则提示,https://arxiv.org/abs/2406.12045
+y,τ-bench零售履约(GPT-4o八连测),零售订单退换改址(连续8次一致),115,八次独立运行全对上限pass^8,25.0,75.0,0.1920,0.2252,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,摘要与5.1节，gpt-4o retail pass^8低于25%按25%上界计,https://arxiv.org/abs/2406.12045
+y,τ-bench航司改签(GPT-4o单次),机票改签退票行李(含规则提示),50,单次端到端写库正确率pass^1,35.2,64.8,0.3128,0.3669,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1与Table 2，gpt-4o airline pass^1,https://arxiv.org/abs/2406.12045
+y,τ-bench航司改签(GPT-4o去规则),机票改签退票行李(移除规则提示),50,无系统规则提示单次正确率pass^1,10.8,89.2,0.0697,0.0818,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 3，gpt-4o airline由33.2%降至10.8%,https://arxiv.org/abs/2406.12045
+y,τ-bench零售履约(Claude-3-Opus),零售订单退换改址(含规则提示),115,单次端到端写库正确率pass^1,44.2,55.8,0.4562,0.5350,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 2，claude-3-opus retail pass^1,https://arxiv.org/abs/2406.12045
+z,TheAgentCompany全职能(Gemini-2.5-Pro),模拟软件企业跨四平台全部任务,175,全检查点端到端完成率Success,30.3,69.7,0.2504,0.2936,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，OpenHands 0.28.1配Gemini-2.5-Pro,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany全职能(Claude-3.7-Sonnet),模拟软件企业跨四平台全部任务,175,全检查点端到端完成率Success,26.3,73.7,0.2055,0.2410,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，OpenHands 0.28.1配Claude-3.7-Sonnet,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany全职能(Claude-3.5-Sonnet),模拟软件企业跨四平台全部任务,175,全检查点端到端完成率Success,24.0,76.0,0.1819,0.2133,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，OpenHands 0.14.2配Claude-3.5-Sonnet,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany研发职能(SDE),代码仓库开发与测试任务(Gemini-2.5-Pro),69,全检查点端到端完成率Success,37.68,62.32,0.3482,0.4084,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 5，SDE 69项任务Success,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany项目管理(PM),工单排期与跨组协调任务(Gemini-2.5-Pro),28,全检查点端到端完成率Success,39.29,60.71,0.3727,0.4371,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 5，PM 28项任务Success,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany人力资源(HR),简历筛选与人事流程任务(Gemini-2.5-Pro),29,全检查点端到端完成率Success,34.48,65.52,0.3031,0.3555,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 5，HR 29项任务Success,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany数据科学(DS),数据分析与报表任务(Gemini-2.5-Pro),14,全检查点端到端完成率Success,14.29,85.71,0.0960,0.1126,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 5，DS 14项任务Success,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany行政事务(Admin),日常行政与文档传递任务(Gemini-2.5-Pro),15,全检查点端到端完成率Success,13.33,86.67,0.0886,0.1039,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 5，Admin 15项任务Success,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany财务核算(Finance),财务报表核对与请示总监(Gemini-2.5-Pro),12,全检查点端到端完成率Success,8.33,91.67,0.0523,0.0614,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 5，Finance 12项任务Success(Claude-3.7为0.00%),https://arxiv.org/abs/2412.14161
+z,TheAgentCompany文档云盘(ownCloud),涉及企业网盘读写任务(Gemini-2.5-Pro),70,全检查点端到端完成率Success,12.86,87.14,0.0850,0.0997,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 4，ownCloud 70项任务Success,https://arxiv.org/abs/2412.14161
+z,TheAgentCompany即时通讯(RocketChat),涉及向同事发信确认任务(Gemini-2.5-Pro),79,全检查点端到端完成率Success,29.11,70.89,0.2365,0.2774,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 4，RocketChat 79项任务Success,https://arxiv.org/abs/2412.14161
+aa,WorkArena企业系统总评(GPT-4),ServiceNow企业工作台33类常规任务,33,零样本界面执行成功率SR,54.8,45.2,0.6982,0.8189,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，WorkArena整体SR 54.8%,https://arxiv.org/abs/2403.07718
+aa,WorkArena菜单导航(GPT-4),ServiceNow后台菜单寻址,33,零样本界面执行成功率SR,95.0,5.0,10.9422,12.8336,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，Menu子类SR 95.0%,https://arxiv.org/abs/2403.07718
+aa,WorkArena服务目录采购(GPT-4),ServiceNow标准目录申领下单,33,零样本界面执行成功率SR,78.9,21.1,2.1535,2.5258,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，Service catalog子类SR 78.9%,https://arxiv.org/abs/2403.07718
+aa,WorkArena列表排序(GPT-4),ServiceNow业务单据排序,33,零样本界面执行成功率SR,58.3,41.7,0.8052,0.9443,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，List-sort子类SR 58.3%,https://arxiv.org/abs/2403.07718
+aa,WorkArena表单填写(GPT-4),ServiceNow业务工单录入提交,33,零样本界面执行成功率SR,58.0,42.0,0.7953,0.9328,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，Form子类SR 58.0%,https://arxiv.org/abs/2403.07718
+aa,WorkArena知识库检索(GPT-4),ServiceNow内部知识库查阅作答,33,零样本界面执行成功率SR,50.0,50.0,0.5759,0.6755,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，Knowledge子类SR 50.0%,https://arxiv.org/abs/2403.07718
+aa,WorkArena多条件列表筛选(GPT-4),ServiceNow复杂过滤条件筛单,33,零样本界面执行成功率SR,0.0,100.0,0.0000,0.0000,零抽检上界假设下专技岗单次兜底耗时上限除原经办耗时倍数,Table 1，List-filter子类SR 0.0%,https://arxiv.org/abs/2403.07718

@@ -1,0 +1,28 @@
+a|国务院办公厅|关于全面推进城镇老旧小区改造工作的指导意见（国办发〔2020〕23号）|2020-07-20|国家发展改革委|https://www.ndrc.gov.cn/fzggw/jgsj/tzs/sjdt/202007/t20200728_1234742.html
+b|住房和城乡建设部办公厅、国家发展改革委办公厅、财政部办公厅|关于进一步明确城镇老旧小区改造工作要求的通知（建办城〔2021〕50号）|2021-12-14|住房和城乡建设部|https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_763563.html
+c|住房和城乡建设部|高质量完成“十四五”规划系列主题新闻发布会实录|2025-10-11|住房和城乡建设部|https://www.mohurd.gov.cn/xinwen/jsyw/art/2025/art_09d559f5409e45aeaa9e874af395d2d5.html
+d|中国社会工作报|前三季度全国累计完工改造城镇老旧小区1.6万个|2026-10-26|中央社会工作部|https://www.zyshgzb.gov.cn/n1/2026/1026/c462751-40821543.html
+e|六安市住房和城乡建设局|六安市2025年城镇老旧小区改造细化表|2025-05-12|六安市住房和城乡建设局|https://zjj.luan.gov.cn/public/6608291/10669374.html
+f|临沂日报|老旧小区改造 屋顶反倒漏水 媒体督办后完成维修|2026-12-08|临沂市人民政府|https://www.linyi.gov.cn/info/9321/528709.htm
+g|大连市西岗区审计局|关于西岗区2025年度预算执行和其他财政收支的审计工作报告|2026-10-13|大连市西岗区人民政府|https://dlxg.gov.cn/wcm.files/upload/CMSdlxg/202610/202610130910042.pdf
+h|常州市金坛区金城镇人民政府|江苏省政府专项债券项目绩效自评价报告（金城镇2025年度城镇老旧小区改造项目）|2026-08-26|常州市金坛区人民政府|https://www.jintan.gov.cn/html/czjt/2026/PBAAAQPI_0826/30821.html
+i|重庆市渝中区财政局|2025年渝中区重点绩效评价结果（大坪正街片区老旧小区改造提升项目）|2025-10-28|重庆市渝中区人民政府|https://www.cqyz.gov.cn/bm_229/qczj/zwxx_97154/dt/202510/t20251028_15119565.html
+j|许昌市建安区人民政府|建安区2022年老旧小区改造项目绩效评价报告|2023-12-06|许昌市建安区人民政府|https://www.jianan.gov.cn/uploadfile/a9141171-dd05-4d7f-9f89-141f40115a1a/20231206101322790.pdf
+k|福建省审计厅、晋江市审计局|晋江：探索嵌入式投资审计模式 助推投资审计提质增效|2025-08-15|福建省审计厅|https://sjt.fujian.gov.cn/ztzl/sjky/kyxx/202508/t20250815_6992214.htm
+l|大冶市审计局|关于2024年度本级财政预算执行和其他财政收支的审计工作报告|2025-09-22|大冶市人民政府|https://www.hbdaye.gov.cn/zfxxgk/fdgknr/qtzdgknr/2020sjgk/202512/t20251201_1284808.html
+m|深圳市盐田区盐田街道办事处|关于盐田区老旧小区改造资金和物业政策落实情况审计整改情况报告|2026-11-23|深圳盐田政府在线|https://www.yantian.gov.cn/isz/tzgg/content/post_13071869.html
+n|深圳市盐田区沙头角街道办事处|关于盐田区老旧小区改造资金和物业政策落实情况专项审计有关问题整改情况的公示|2026-09-03|深圳盐田政府在线|https://www.yantian.gov.cn/isz/tzgg/content/post_12965926.html
+o|深圳市盐田区审计局|盐田区审计局“穿透式审计”助力老旧小区改造提质增效|2026-04-13|深圳盐田政府在线|https://www.yantian.gov.cn/cn/zjyt/jjyt/bmxx/content/post_12732849.html
+p|广州市越秀区审计局|广州市越秀区审计局开展老旧小区微改造项目专项审计 助力民生工程提质增效|2025-11-25|广州市审计局|https://sjj.gz.gov.cn/gzdt/content/post_10565154.html
+q|上海市房屋管理局|对市十六届人大二次会议第0008号代表建议的答复（沪房建议复〔2024〕73号）|2024-05-28|上海市人民政府|https://www.shanghai.gov.cn/gwk/search/content/f57b0d012ff0446c993ba5cab069d2dc
+r|深圳市福田区水务局|关于福田区第七期优质饮用水入户工程的听证报告|2020-11-12|福田政府在线|https://www.szft.gov.cn/bmxx/qswj/tzgg/content/post_8259775.html
+s|北京晨报|“访民问暖”进老旧小区测室温|2017-12-26|北京市城市管理委员会|https://csglw.beijing.gov.cn/zwxx/zwdtxx/mtbd/201912/t20191204_846856.html
+t|最高人民法院、住房和城乡建设部|老旧小区既有住宅加装电梯典型案例|2023-11-08|最高人民法院|https://www.court.gov.cn/zixun/xiangqing/417032.html
+u|上海市房屋管理局|对市十六届人大三次会议第0217号代表建议的答复|2025-05-30|上海市房屋管理局|https://fgj.sh.gov.cn/bljg/20250605/f8509cd2c6eb417d886abe91e327c473.html
+v|上海市房屋管理局|对市十六届人大三次会议第1119号代表建议的答复|2025-05-30|上海市房屋管理局|https://fgj.sh.gov.cn/bljg/20250605/8d91cb8a80454ed8994f70f978e2eb72.html
+w|上海市房屋管理局|对市十六届人大四次会议第0967号代表建议的答复|2026-07-30|上海市房屋管理局|https://fgj.sh.gov.cn/bljg/20260730/9748fd6ab85d46d8ba99a0da734b470a.html
+x|北京市住房和城乡建设委员会等部门|印发《关于老旧小区综合整治实施适老化改造和无障碍环境建设的指导意见》的通知|2021-05-25|北京市住房和城乡建设委员会|https://zjw.beijing.gov.cn/bjjs/ljxqgzhlljt/ljxqgz/gzyj1/qt77/743786386/index.shtml
+y|北京市信访办公室归档|老小区成立自管会 胡家园社区物业管理有三招|2017-08-17|北京市信访办公室|https://xfb.beijing.gov.cn/xfgz/wmryzlt/201905/t20190506_24649.html
+z|福建日报|聚焦小区公共收益|2022-10-21|福建省住房和城乡建设厅|https://zjt.fujian.gov.cn/xxgk/gzdt/sxdt/202210/t20221021_6021132.htm
+aa|上海市住房和城乡建设管理委员会|对市十六届人大三次会议第0054号代表建议的答复|2025-05-12|上海市住房和城乡建设管理委员会|https://zjw.sh.gov.cn/bljg/20250512/968200b1bca74605a7fea2d8d8a1be0b.html
+ab|广州市人民政府办公厅|关于印发广州市老旧小区改造工作实施方案的通知|2021-04-22|广州市住房和城乡建设局|https://zfcj.gz.gov.cn/zjdt/ztzl/gzsljxqgz/zcwj/content/post_7256320.html

@@ -1,0 +1,28 @@
+a|财政部、工业和信息化部|政府采购促进中小企业发展管理办法（财库〔2020〕46号）|2020-12-18|财政部国库司|https://gks.mof.gov.cn/guizhangzhidu/202012/P020201228514483258334.pdf
+b|财政部|关于进一步加大政府采购支持中小企业力度的通知（财库〔2022〕19号）|2022-05-30|中国政府网|https://app.www.gov.cn/govdata/gov/202206/01/485609/article.html
+c|财政部|关于推动解决政府采购异常低价问题的通知（财库〔2026〕2号）|2026-01-21|财政部国库司|http://gks.mof.gov.cn/guizhangzhidu/202601/t20260121_3982332.htm
+d|财政部|政府采购货物和服务招标投标管理办法（财政部令第87号）|2017-07-11|上海市发展和改革委员会转载|https://fgw.sh.gov.cn/ys-zfcg-1.3.3.2-h5/20240325/e731a0339ebe420f98e2caccc53ce73d.html
+e|财政部|政府采购质疑和投诉办法（财政部令第94号）|2017-12-26|财政部条法司|https://www.mof.gov.cn/gp/xxgkml/tfs/201801/t20180102_2791702.htm
+f|国务院|中华人民共和国招标投标法实施条例（国务院令第613号，2019年修订）|2019-03-02|司法部国家行政法规库|https://xzfg.moj.gov.cn/mobile/law/detail?LawID=339
+g|国务院办公厅|国务院办公厅关于创新完善体制机制推动招标投标市场规范健康发展的意见（国办发〔2024〕21号）|2024-05-02|生态环境部转载|https://www.mee.gov.cn/zcwj/gwywj/202405/t20240511_1072895.shtml
+h|国务院|国务院关于进一步优化政务服务提升行政效能推动“高效办成一件事”的指导意见（国发〔2024〕3号）|2024-01-16|中国政府网|https://app.www.gov.cn/govdata/gov/202401/16/511211/article.html
+i|上海市人民政府办公厅|上海市深化“一网通办”改革打造“高效办成一件事”最佳体验地行动方案（沪府办发〔2026〕6号）|2026-05-01|上海市人民政府公报|https://www.shanghai.gov.cn/202611bgtwj/20260616/23d72a9852c34298817453c8733061aa.html
+j|北京市政务服务和数据管理局等|北京市智慧城市场景创新需求清单（第一批）附件1|2026-11-04|北京市人民政府门户网站|https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/W020261104630009214517.docx
+k|湖南省人民政府|湖南省贯彻落实国务院“人工智能+”行动的实施方案|2025-10-30|湖南省人民政府门户网站|https://hunan.gov.cn/topic/rgzncy/rgznzcsd/202510/t20251030_34068985.html
+l|深圳市财政局|深圳市财政局关于贯彻落实进一步加大政府采购支持中小企业力度有关事宜的通知|2022-06-15|深圳市财政局|http://szfb.sz.gov.cn/gkmlpt/content/9/9925/post_9925577.html
+m|审计署|国务院关于2024年度中央预算执行和其他财政收支的审计工作报告|2025-06-24|审计署|https://www.audit.gov.cn/n5/n26/c10619920/part/10690741.pdf
+n|审计署|中央部门单位2024年度预算执行等审计查出问题的整改情况（附件2）|2025-12-22|审计署|https://www.audit.gov.cn/n5/n26/c10758168/part/10758344.pdf
+o|高邮市财政局|高邮市财政局政府采购投诉处理决定书（邮财购决〔2026〕06号）|2026-08-06|高邮市政府采购网|https://gaoyou.yangzhou.gov.cn/gyszfcgw/cggk/fsbg/art/2026/art_07795fd78c6c41588097c616b1c43897.html
+p|北京市海淀区财政局|海淀区财政局政府采购投诉处理决定书[2026]海财采购诉第（24）号|2026-11-26|海淀区人民政府网|https://zyk.bjhd.gov.cn/jbdt/auto4495_51790/auto4495_52622/auto4495_52652/auto4495_52663/202611/t20261130_4837467_hd.shtml
+q|呼和浩特市财政局|政府采购行政处罚决定书（呼财购决[2023]22号）|2023-09-12|呼和浩特市财政局|https://czj.huhhot.gov.cn/slb/ggtz/202309/t20230912_1587341.html
+r|深圳市光明区财政局|深圳市光明区财政局政府采购投诉处理决定书（深光财书〔2020〕12号）|2020-07-17|深圳市光明区人民政府|https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/zfcg/cgzbcf/content/post_7899303.html
+s|广州市财政局|政府采购投诉处理决定书（穗财采〔2019〕44号）|2019-02-02|广州市财政局|https://czj.gz.gov.cn/zwgk/ggzypzlyxxgk/content/post_2684282.html
+t|长春市财政局|长春市财政局政府采购投诉处理决定书（长财采购决〔2019〕27号）|2019-05-28|长春市财政局|http://czj.changchun.gov.cn/zwgk/zdlygk/xzzfgs/201905/P020190528383757814075.pdf
+u|常州市政府采购中心|常州市智慧市场监管项目（2026）更正公告（JSZC-320400-JZCG-G2026-0375）|2026-11-16|常州市政府采购网|https://zfcg.changzhou.gov.cn/html/ns/zfjzcg_gzgg/876521488624248.html
+v|淮安市公共资源交易中心洪泽分中心|淮安市洪泽区档案馆电子档案在线归档系统项目更正公告(二)|2026-12-02|淮安市财政局|https://czj.huaian.gov.cn/col/17162_587472/content/17960544/8a4a5393a1a0ba2301a235d5be390434.html
+w|格尔木市文体旅游广电局、青海中旭工程项目管理有限公司|2027年春节元宵节灯展亮化建设项目的更正公告|2026-12-17|中国政府采购网|http://ftp.ccgp.gov.cn/cggg/dfgg/gzgg/202612/t20261217_27902566.htm
+x|江苏省特种设备安全监督检验研究院等|江苏省特检院老旧设备更新项目公开招标文件（JSZC-320000-HWZX-G2026-0625）|2026-11公开版|江苏政府采购网|http://www.ccgp-jiangsu.gov.cn/fileApi/320000/202611/4471950848ee46769a6590b3ac8784fd.doc
+y|中国人民银行集中采购中心|百行征信有限公司2025年服务器采购项目公开招标文件（RH-WTGK2025037-1、2）|2025-06公开版|中国人民银行集中采购中心|https://jzcg.pbc.gov.cn/gpx-bid-file/ZZZZZZ/gpx-template/2025/9/8/2c96d1ac991479b301992888a1274ffb.pdf?accessCode=d802373eeb0fafb6c7b9d8802775e1e2
+z|温岭市坞根生态农业发展有限公司、浙江科佳工程咨询有限公司|温岭市环乐清湾沿海生态带建设项目信息化系统公开招标采购文件|2022-08公开版|浙江政务服务网附件库|https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2760/site/attach/-1/2208051654253491350.pdf
+aa|Varun Magesh, Faiz Surani, Matthew Dahl, Mirac Suzgun, Christopher D. Manning, Daniel E. Ho|Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools（arXiv:2405.20362）|2024-05-30|arXiv|https://arxiv.org/abs/2405.20362
+ab|Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape 等|Lost in the Middle: How Language Models Use Long Contexts（arXiv:2307.03172）|2023-07-06|arXiv|https://arxiv.org/abs/2307.03172

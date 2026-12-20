@@ -1,0 +1,28 @@
+a|工业和信息化部运行监测协调局|2020年软件和信息技术服务业统计公报|2021-02-25转载|上海市软件行业协会|https://www.ssia.org.cn/page123?article_id=197
+b|人民日报海外版|软件业务去年收入94994亿元 工业软件产品业务收入同比增长24.8%|2022-01-25转载|中国政府网|https://app.www.gov.cn/govdata/gov/202201/25/481169/article.html
+c|工业和信息化部运行监测协调局|2021年软件和信息技术服务业统计公报|2022-01-29转载|安全内参资料库|https://www.secrss.com/articles/38644
+d|工业和信息化部运行监测协调局|2022年软件和信息技术服务业统计公报|2023-02-01转载|上海市软件行业协会|https://www.ssia.org.cn/page73?article_id=679
+e|新华社|2023年我国软件业务收入同比增长13.4%|2024-02-13|新华网|http://www.news.cn/fortune/20240213/7e88c49bac3240eaa2856d23a7afa277/c.html
+f|人民邮电报|2024年我国软件业务收入137276亿元|2025-02-06转载|数字中国建设峰会|https://www.digitalchina.gov.cn/2024/xwzx/qwfb/202502/t20250206_4971723.htm
+g|人民日报|2025年我国软件业务收入同比增长13.2%|2026-02-02|人民日报图文数据库|http://paper.people.com.cn/rmrb/pc/content/202602/02/content_30137429.html
+h|新华社|2025年我国软件业务收入同比增长13.2%（含四分项数据）|2026-01-30转载|中国产业经济信息网|https://www.cinic.org.cn/xw/tjsj/1622753.html
+i|经济参考报|前十月我国软件业务收入超13万亿元|2026-12-03|经济参考网|http://jjckb.xinhuanet.com/20261203/df95cec1a6ba4686b1c2ee4b22bf6cfe/c.html
+j|国家统计局|中华人民共和国2025年国民经济和社会发展统计公报|2026-02-28|国家统计局|https://www.stats.gov.cn/zwfwck/sjfb/202602/t20260228_1962662.html
+k|国家统计局、国务院第五次全国经济普查领导小组办公室|第五次全国经济普查公报（第四号）——第三产业基本情况之一|2024-12-26|国家统计局|https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202412/t20241226_1957894.html
+l|国家统计局|2024年城镇单位就业人员年平均工资情况|2025-05-16|国家统计局|https://www.stats.gov.cn/sj/zxfb/202505/t20250516_1959826.html
+m|国家统计局|2025年城镇单位就业人员年平均工资情况|2026-05-15|国家统计局|https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html
+n|新华社|三部门印发制造业企业数字化转型实施指南|2024-12-14|中国政府网|https://app.www.gov.cn/govdata/gov/202412/14/522696/article.html
+o|工业和信息化部中小企业发展促进中心等|新乡市起重装备制造业中小企业数字化转型实践样本|2025年公开版|工业和信息化部优质中小企业梯度培育平台|https://zjtx.miit.gov.cn/hy/%E6%96%B0%E4%B9%A1%E5%B8%82%E8%B5%B7%E9%87%8D%E8%A3%85%E5%A4%87%E5%88%B6%E9%80%A0%E4%B8%9A%E4%B8%AD%E5%B0%8F%E4%BC%81%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96%E8%BD%AC%E5%9E%8B%E5%AE%9E%E8%B7%B5%E6%A0%B7%E6%9C%AC.pdf
+p|工业和信息化部办公厅|关于印发人工智能赋能新型工业化典型应用案例名单的通知|2025-01-02转载|国家科技创新信息服务平台|https://www.ncsti.gov.cn/kjdt/tzgg/202501/t20250102_191452.html
+q|国家数据局|2025年“数据要素×”大赛全国总决赛获奖项目案例集|2026-03-03|国家数据局|https://www.nda.gov.cn/sjj/zhuanti/ztsjysx/sjysal/0303/ff808081-9b5e8657-019c-b2f08cfb-08c6.pdf
+r|科技日报|释放央企势能，以AI牵引全链创新升级|2026-12-18转载|国务院国有资产监督管理委员会|http://www.sasac.gov.cn/n2588025/n2588139/c36369741/content.html
+s|用友网络科技股份有限公司|用友网络科技股份有限公司2025年半年度报告|2025-08-27|巨潮资讯网|https://static.cninfo.com.cn/finalpage/2025-08-27/1224579433.PDF
+t|上海宝信软件股份有限公司|上海宝信软件股份有限公司2026年半年度报告|2026-08-20|巨潮资讯网|http://static.cninfo.com.cn/finalpage/2026-08-20/1225482447.PDF
+u|北京致远互联软件股份有限公司|北京致远互联软件股份有限公司2026年半年度报告|2026-08-26|巨潮资讯网|http://static.cninfo.com.cn/finalpage/2026-08-26/1225505150.PDF
+v|Erik Brynjolfsson, Danielle Li, Lindsey R. Raymond|Generative AI at Work（arXiv:2304.11771）|2023-04-24|arXiv|https://arxiv.org/abs/2304.11771
+w|Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer|The Impact of AI on Developer Productivity: Evidence from GitHub Copilot（arXiv:2302.06590）|2023-02-13|arXiv|https://arxiv.org/abs/2302.06590
+x|Joel Becker, Nate Rush, Elizabeth Barnes, David Rein|Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity（arXiv:2507.09089v2）|2025-07-25|arXiv|https://arxiv.org/abs/2507.09089
+y|Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan|τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains（arXiv:2406.12045）|2024-06-17|arXiv|https://arxiv.org/abs/2406.12045
+z|Frank F. Xu, Yufan Song, Boxuan Li 等|TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks（arXiv:2412.14161v3）|2025-09-10|arXiv|https://arxiv.org/abs/2412.14161
+aa|Alexandre Drouin, Maxime Gasse, Massimo Caccia 等|WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?（arXiv:2403.07718v2）|2024-03-12|arXiv|https://arxiv.org/abs/2403.07718
+ab|美国国家标准与技术研究院|Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile（NIST AI 600-1）|2024-07-26|NIST|https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence

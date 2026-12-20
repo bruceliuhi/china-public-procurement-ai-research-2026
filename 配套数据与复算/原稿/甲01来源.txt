@@ -1,0 +1,30 @@
+a|国家统计局|2021年1—10月份全国规模以上工业企业利润及分行业财务指标|2021-11-27|国家统计局|https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901289.html
+b|国家统计局|2022年1—10月份全国规模以上工业企业利润下降3.0%|2022-11-27|国家统计局|https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901664.html
+c|国家统计局|2023年1—10月份全国规模以上工业企业利润下降7.8%|2023-11-27|国家统计局|https://www.stats.gov.cn/sj/zxfb/202311/t20231127_1944914.html
+d|国家统计局|2024年1—10月份全国规模以上工业企业利润下降4.3%|2024-11-27|国家统计局|https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202411/t20241127_1957580.html
+e|国家统计局|2025年1—10月份全国规模以上工业企业利润增长1.9%|2025-11-27|国家统计局|https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202511/t20251127_1961933.html
+f|国家统计局|2026年1—10月份全国规模以上工业企业利润增长16.0%|2026-11-27|国家统计局|https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html
+g|重庆日报|重庆顺多利“三大步”登顶行业冠军|2025-02-20转载|重庆市北碚区人民政府|https://www.beibei.gov.cn/bm/qzstzj/zwxx_58244/dt_58245/202502/t20250220_14322684.html
+h|国家税务总局广东省税务局|税收数据折射广东机器人产业“攀高向新”加速度|2026-07-06|广东省税务局|https://guangdong.chinatax.gov.cn/gdsw/zhhqsw_dmtxc/2026-07/06/content_746436e0ab664f138b21148c81f8895a.shtml
+i|新华日报|江苏出台机器人减速器行业智改数转网联实施指南|2026-01-15|人民网江苏频道|http://js.people.com.cn/n2/2026/0115/c360301-41472519.html
+j|福建日报|未来产业，传统制造业城市怎么接|2026-06-24|福建省人民政府|https://www.fujian.gov.cn/xwdt/mszx/202606/t20260624_7166945.htm
+k|深圳市福田区华强北街道办事处|从华强北“行话”到“深圳周期”|2026-09-01|深圳市福田区人民政府|https://www.szft.gov.cn/fthqb/gkmlpt/content/12/12962/post_12962199.html
+l|工业和信息化部办公厅|关于进一步加快制造业中试平台体系化布局和高水平建设的通知|2025-11-11|工业和信息化部|https://www.miit.gov.cn/jgsj/kjs/jscx/zlpp/art/2025/art_e58b35fa1ba44534a1f3b82a536a08a4.html
+m|工业和信息化部等五部门办公厅|关于联合开展制造业中试验证需求征集工作的通知|2026-12-04|工业和信息化部|https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_d196e867012d41da8a8b737eaf7678c9.html
+n|重庆两江新区管理委员会|两江协同创新区再添两大中试平台|2026-02-13|重庆两江新区政府网|https://ljxq.gov.cn/zwxx/ljyw/202602/t20260213_15444071.html
+o|国家林业和草原局|大兴安岭漠河林业局车辆寒地测试产业爆发式增长|2025-12-05|国家林业和草原局|https://www.forestry.gov.cn/c/www/dmxagzdt/652445.jhtml
+p|人民日报|火焰山下“烤”出亿元大产业（探访）|2026-07-23|人民日报数字报|https://paper.people.com.cn/rmrb/pc/content/202607/23/content_30170474.html
+q|美国国家标准与技术研究院|NIST工程统计手册 6.1.6 过程能力（Process Capability）|官网手册版|NIST|https://itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm
+r|美国国家标准与技术研究院|NIST工程统计手册 2.4.1 量具重复性与再现性研究要点|官网手册版|NIST|https://itl.nist.gov/div898/handbook/mpc/section4/mpc41.htm
+s|美国国家标准与技术研究院|Digital Thread for Manufacturing（制造业数字主线）|项目说明版|NIST|https://www.nist.gov/programs-projects/digital-thread-manufacturing
+t|美国国家标准与技术研究院|制造数据采集、整理和复用建议（NIST AMS 300-11）|2020-07|NIST|https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.300-11.pdf#page=13
+u|国家市场监督管理总局|一汽丰田汽车（成都）有限公司长春丰越分公司召回部分国产汽车（S2025M0069V）|2025-05-09|国家市场监督管理总局|https://www.samr.gov.cn/zlfzj/sjdt/gzdt/art/2025/art_0e4a6b9d1e554e929264c8df1ddcf2c1.html
+v|国家市场监督管理总局|奇瑞汽车股份有限公司召回部分奇瑞瑞虎5x、欧萌达汽车（S2026M0146V）|2026-11-06|国家市场监督管理总局|https://www.samr.gov.cn/zlfzj/sjdt/gzdt/art/2026/art_5b9a27d189fa420ea1fc4b8d926d189d.html
+w|国家市场监督管理总局|浙江吉利汽车有限公司召回部分吉利银河与领克系列汽车（S2026M0111V、S2026M0112V）|2026-08-21|国家市场监督管理总局|https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_4b10150a9a1f45bfa04fe70e55cbc94d.html
+x|淮北市市场监督管理局|淮北市一项质量强链攻关项目入选全省十大质量攻关案例|2024-11-15|淮北市市场监督管理局|https://amr.huaibei.gov.cn/gszx/gskx/57823073.html
+y|国务院|保障中小企业款项支付条例（中华人民共和国国务院令第802号）|2025-03-25|生态环境部国务院文件专栏|https://www.mee.gov.cn/zcwj/gwywj/202503/t20250325_1104643.shtml
+z|工业和信息化部等四部门|关于开展2025年“百场万企”大中小企业融通对接活动的通知|2025-05-23|工业和信息化部|https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2025/art_64d5c59a104e40ba9e4106afdc1236d4.html
+aa|工业和信息化部等三部门办公厅|关于组织实施2026年首台（套）重大技术装备保险补偿政策的通知|2026-06-23|工业和信息化部|https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_fefca99ac5934ebd905b2232e417e317.html
+ab|审计署审计科研所|国企强链补链政策落实中存在的问题及审计关注点|2025-11-07|审计署|https://www.audit.gov.cn/n6/n39/c10747197/content.html
+ac|国务院|缺陷汽车产品召回管理条例（国务院令第626号，2019年修订）|2019-03-02|司法部国家行政法规库|https://xzfg.moj.gov.cn/front/law/detail?LawID=360
+ad|爱柯迪股份有限公司|爱柯迪股份有限公司2026年半年度报告|2026-08-28|巨潮资讯网|https://static.cninfo.com.cn/finalpage/2026-08-28/1225519363.PDF

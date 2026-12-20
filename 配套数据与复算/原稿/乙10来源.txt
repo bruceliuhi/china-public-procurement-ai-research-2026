@@ -1,0 +1,30 @@
+a|文化和旅游部|国际博物馆日中国主会场活动在京举办（发布2024年全国博物馆事业发展数据）|2025-05-19|文化和旅游部官网|https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/bj/202505/t20250519_960030.html
+b|国家文物局|国家文物局关于进一步提升博物馆讲解服务工作水平的指导意见（文物博发〔2023〕896号）|2023-09-01|国家文物局官网|http://www.ncha.gov.cn/art/2023/9/1/art_2237_46302.html
+c|国家文物局办公室|国家文物局办公室关于做好2026年暑期博物馆开放服务工作的通知（办博函〔2026〕855号）|2026-07-20|国家文物局官网|http://www.ncha.gov.cn/art/2026/7/20/art_2318_48397.html
+d|国家文物局|国家文物局关于进一步加强全国博物馆陈列展览内容审核工作的通知（文物博函〔2026〕1233号）|2026-08-19|中国博物馆协会官网|https://www.chinamuseum.org.cn/cma/detail.html?id=13&contentId=14767
+e|国家发展改革委等九部门|关于推进博物馆改革发展的指导意见|2021-05-25|国家发展和改革委员会官网|https://www.ndrc.gov.cn/fzggw/jgsj/shs/sjdt/202105/t20210525_1280807.html
+f|国家市场监督管理总局、国家标准化管理委员会|博物馆开放服务规范（GB/T 36721-2018）|2018-09-28|全国标准信息公共服务平台|https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=080DE6262792FE5CAAA909619F235E61
+g|全国人大常委会|中华人民共和国无障碍环境建设法|2023-06-28|共产党员网法规库|https://www.12371.cn/2023/06/29/ARTI1687994873832995.shtml
+h|联合国教科文组织、中国博物馆协会|中国博物馆无障碍建设指南（2025年联合出版）|2025-10|中国博物馆协会官网|https://www.chinamuseum.org.cn/cma/webfile/Resource%20Download/2025-10%20%E6%97%A0%E9%9A%9C%E7%A2%8D%E5%BB%BA%E8%AE%BE%E6%8C%87%E5%8D%97_%E7%94%B5%E5%AD%90%E4%B8%8B%E8%BD%BD%E7%89%88.pdf
+i|故宫博物院|故宫博物院讲解服务路线与讲解服务收费标准|2026-04-30更新|故宫博物院官网|https://www.dpm.org.cn/announce_detail/239321.html
+j|故宫博物院|故宫博物院参观须知|2025现行版|故宫博物院官网|https://www.dpm.org.cn/singles_detail/259831.html
+k|故宫博物院|无障碍·共美好——故宫博物院举办手语服务发布与残健融合体验活动|2023-05-19|文化和旅游部官网|https://www.mct.gov.cn/whzx/zsdw/ggbwy/202305/t20230519_943890.html
+l|中国国家博物馆|中国国家博物馆关于规范馆内讲解和研学秩序的通知|2025-08-25|中国国家博物馆官网|https://www.chnmuseum.cn/gbgg/202508/t20250825_272523.shtml
+m|中国国家博物馆|中国国家博物馆收费讲解预约须知|2026现行版|中国国家博物馆预约平台|https://pcticket.chnmuseum.cn/commentate/general
+n|上海博物馆|上海博物馆东馆参观须知与导览服务项目标准|2024-09-15实行|上海博物馆官网|https://www.shanghaimuseum.net/mu/frontend/pg/m/service/visit-east
+o|上海博物馆|上海博物馆人民广场馆观众须知与导览服务标准|2026现行版|上海博物馆官网|https://www.shanghaimuseum.net/mu/frontend/pg/service/visit-west-1
+p|苏州博物馆|苏州博物馆社会机构和个人讲解活动管理办法|2020-09-17|苏州博物馆官网|https://www.szmuseum.com/News/Details/f650cf37-5e5b-428e-968e-746475c8b172
+q|苏州博物馆|苏州博物馆开放服务指南（本馆）|2025-01-08|苏州博物馆官网|https://www.szmuseum.com/News/Index/OpenGuide
+r|苏州博物馆|苏州博物馆开放服务指南（西馆）|2025-01-08|苏州博物馆官网|https://www.szmuseum.com/News/Details/kfznxg
+s|首都博物馆|首都博物馆讲解导览服务与开放指南|2025-11-24|首都博物馆官网|https://capitalmuseum.org.cn/article/8dab11b5def44033b08f25d56c428f78
+t|国家自然博物馆|国家自然博物馆服务项目与收费讲解项目标准|2026现行版|国家自然博物馆官网|https://www.nnhm.org.cn/cgzx/fwxm/index.shtml
+u|中国科学家博物馆|中国科学家博物馆参观须知|2024-07-24|国家科技传播中心官网|https://cccst.org.cn/zxyw/tzgg/art/2024/art_e3407a5fc66f47d4b7b2dbd31b6ebc6f.html
+v|河南博物院|河南博物院预约参观与人工讲解服务公告|2020-08-08|河南博物院官网|https://www.chnmus.net/sitesources/hnsbwy/page_pc/gzfw/fwzn/articlea69dd7a182cb45708b57e4f7351fad9e.html
+w|成都金沙遗址博物馆|成都金沙遗址博物馆线上与线下讲解导览服务标准|2026现行版|成都金沙遗址博物馆官网|https://www.jinshasitemuseum.com/info/695
+x|上海市文化和旅游局|上海市2024年度旅游发展基金补助地方项目资金绩效自评报告|2025-08|上海市人民政府门户网站|https://www.shanghai.gov.cn/cmsres/e1/e192f467a7cd40a1908fc0c6ffb59b7e/d200b8d76d4456b815c9c06e570718dc.pdf
+y|深圳市文化广电旅游体育局、深圳博物馆|深圳博物馆中国古代青铜文明展数字互动应用服务项目中标结果公告|2022-12-02|深圳市人民政府门户网站|https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/mpost_10292737.html
+z|深圳市文化广电旅游体育局、深圳博物馆|深圳博物馆云游深博专家云导赏视频及迷你深圳·史文物短视频拍摄制作项目中标公示|2022-07-29|深圳市人民政府门户网站|https://www.sz.gov.cn/szzt2010/wgkzl/jcgk/jcygk/zdzcjc/content/mpost_9989131.html
+aa|Zhang Q., Cao X., Hou Y.|A location-based serious game in museum learning: a comparative field study of visitor experience, motivation, cognitive load, and objective learning outcomes|2026-10-30|Frontiers in Psychology|https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1979842/full
+ab|Castellotti S., D'Agostino O., Del Viva M. M. et al.|Psychophysiological and behavioral responses to descriptive labels in modern art museums|2023-05-03|PLOS ONE|https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0284149
+ac|Carbon C.-C.|Art Perception in the Museum: How We Spend Time and Space in Art Exhibitions (PMC5347319)|2017-02|EMBL-EBI Europe PMC|https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC5347319&resultType=core&format=json
+ad|Neuman A. C., Wroblewski M., Hajicek J., Rubinstein A.|Effects of reverberation on speech recognition in stationary and modulated noise by school-aged children and young adults (PMC3474865)|2012-11|EMBL-EBI Europe PMC|https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC3474865&resultType=core&format=json

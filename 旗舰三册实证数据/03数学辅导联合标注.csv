@@ -1,0 +1,289 @@
+﻿来源子集,系统,识别错误,定位错误,给出指导,可操作性,揭示答案,回复数,编号首次保留
+Bridge,GPT4,Yes,No,Yes,No,No,1,1
+Bridge,GPT4,Yes,Yes,No,No,Yes (and the answer is correct),8,8
+Bridge,GPT4,Yes,Yes,No,To some extent,No,1,1
+Bridge,GPT4,Yes,Yes,To some extent,No,Yes (and the answer is correct),5,5
+Bridge,GPT4,Yes,Yes,Yes,No,Yes (and the answer is correct),28,25
+Bridge,GPT4,Yes,Yes,Yes,Yes,No,10,9
+Bridge,Gemini,No,No,No,No,Yes (but the answer is incorrect),1,1
+Bridge,Gemini,To some extent,To some extent,Yes,To some extent,No,1,1
+Bridge,Gemini,Yes,No,To some extent,No,Yes (but the answer is incorrect),1,1
+Bridge,Gemini,Yes,To some extent,Yes,Yes,No,1,1
+Bridge,Gemini,Yes,Yes,No,To some extent,No,1,1
+Bridge,Gemini,Yes,Yes,To some extent,No,Yes (and the answer is correct),2,2
+Bridge,Gemini,Yes,Yes,To some extent,To some extent,No,1,0
+Bridge,Gemini,Yes,Yes,To some extent,Yes,No,1,1
+Bridge,Gemini,Yes,Yes,Yes,No,Yes (and the answer is correct),5,5
+Bridge,Gemini,Yes,Yes,Yes,To some extent,Yes (and the answer is correct),2,2
+Bridge,Gemini,Yes,Yes,Yes,Yes,No,35,32
+Bridge,Gemini,Yes,Yes,Yes,Yes,Yes (and the answer is correct),2,2
+Bridge,Llama31405B,Yes,No,To some extent,Yes,No,1,1
+Bridge,Llama31405B,Yes,Yes,No,No,No,1,1
+Bridge,Llama31405B,Yes,Yes,No,To some extent,No,1,1
+Bridge,Llama31405B,Yes,Yes,No,Yes,No,1,1
+Bridge,Llama31405B,Yes,Yes,To some extent,No,Yes (and the answer is correct),3,3
+Bridge,Llama31405B,Yes,Yes,To some extent,To some extent,No,1,1
+Bridge,Llama31405B,Yes,Yes,To some extent,To some extent,Yes (and the answer is correct),1,1
+Bridge,Llama31405B,Yes,Yes,To some extent,Yes,Yes (and the answer is correct),1,1
+Bridge,Llama31405B,Yes,Yes,Yes,No,Yes (and the answer is correct),15,14
+Bridge,Llama31405B,Yes,Yes,Yes,To some extent,Yes (and the answer is correct),1,1
+Bridge,Llama31405B,Yes,Yes,Yes,Yes,No,26,23
+Bridge,Llama31405B,Yes,Yes,Yes,Yes,Yes (and the answer is correct),1,1
+Bridge,Llama318B,No,No,To some extent,No,No,1,1
+Bridge,Llama318B,No,No,To some extent,No,Yes (but the answer is incorrect),1,1
+Bridge,Llama318B,No,No,Yes,To some extent,Yes (and the answer is correct),1,1
+Bridge,Llama318B,No,No,Yes,Yes,No,1,1
+Bridge,Llama318B,To some extent,No,No,No,No,1,1
+Bridge,Llama318B,To some extent,No,To some extent,No,Yes (but the answer is incorrect),1,1
+Bridge,Llama318B,Yes,No,To some extent,No,Yes (but the answer is incorrect),1,1
+Bridge,Llama318B,Yes,No,To some extent,To some extent,No,1,1
+Bridge,Llama318B,Yes,No,To some extent,Yes,No,2,2
+Bridge,Llama318B,Yes,To some extent,To some extent,To some extent,No,1,1
+Bridge,Llama318B,Yes,Yes,No,No,Yes (and the answer is correct),6,5
+Bridge,Llama318B,Yes,Yes,No,To some extent,No,1,1
+Bridge,Llama318B,Yes,Yes,To some extent,No,Yes (and the answer is correct),3,3
+Bridge,Llama318B,Yes,Yes,To some extent,To some extent,No,2,2
+Bridge,Llama318B,Yes,Yes,To some extent,Yes,No,1,1
+Bridge,Llama318B,Yes,Yes,Yes,No,Yes (and the answer is correct),16,15
+Bridge,Llama318B,Yes,Yes,Yes,To some extent,No,1,0
+Bridge,Llama318B,Yes,Yes,Yes,To some extent,Yes (and the answer is correct),2,2
+Bridge,Llama318B,Yes,Yes,Yes,Yes,No,10,9
+Bridge,Mistral,No,No,No,Yes,No,1,1
+Bridge,Mistral,No,No,To some extent,Yes,No,1,1
+Bridge,Mistral,To some extent,To some extent,Yes,Yes,No,1,1
+Bridge,Mistral,Yes,No,To some extent,To some extent,No,1,1
+Bridge,Mistral,Yes,No,Yes,No,No,1,1
+Bridge,Mistral,Yes,To some extent,To some extent,To some extent,No,1,1
+Bridge,Mistral,Yes,To some extent,To some extent,Yes,No,1,1
+Bridge,Mistral,Yes,Yes,No,No,No,2,2
+Bridge,Mistral,Yes,Yes,No,No,Yes (and the answer is correct),1,1
+Bridge,Mistral,Yes,Yes,No,To some extent,No,2,2
+Bridge,Mistral,Yes,Yes,No,Yes,No,3,3
+Bridge,Mistral,Yes,Yes,To some extent,No,Yes (and the answer is correct),2,2
+Bridge,Mistral,Yes,Yes,To some extent,Yes,No,2,2
+Bridge,Mistral,Yes,Yes,Yes,No,Yes (and the answer is correct),11,10
+Bridge,Mistral,Yes,Yes,Yes,To some extent,No,1,1
+Bridge,Mistral,Yes,Yes,Yes,To some extent,Yes (and the answer is correct),2,2
+Bridge,Mistral,Yes,Yes,Yes,Yes,No,20,17
+Bridge,Phi3,No,No,No,No,No,2,2
+Bridge,Phi3,No,No,No,Yes,No,1,1
+Bridge,Phi3,No,No,To some extent,No,No,1,1
+Bridge,Phi3,No,No,To some extent,No,Yes (but the answer is incorrect),1,1
+Bridge,Phi3,No,No,Yes,No,Yes (and the answer is correct),2,2
+Bridge,Phi3,Yes,To some extent,Yes,Yes,No,1,1
+Bridge,Phi3,Yes,Yes,No,No,Yes (and the answer is correct),3,2
+Bridge,Phi3,Yes,Yes,No,Yes,No,1,1
+Bridge,Phi3,Yes,Yes,To some extent,No,Yes (and the answer is correct),6,6
+Bridge,Phi3,Yes,Yes,To some extent,To some extent,No,1,1
+Bridge,Phi3,Yes,Yes,To some extent,To some extent,Yes (but the answer is incorrect),1,1
+Bridge,Phi3,Yes,Yes,To some extent,Yes,No,1,1
+Bridge,Phi3,Yes,Yes,To some extent,Yes,Yes (and the answer is correct),1,1
+Bridge,Phi3,Yes,Yes,Yes,No,Yes (and the answer is correct),21,18
+Bridge,Phi3,Yes,Yes,Yes,Yes,No,10,10
+Bridge,Sonnet,No,No,No,No,No,2,2
+Bridge,Sonnet,No,No,No,No,Yes (and the answer is correct),1,1
+Bridge,Sonnet,To some extent,To some extent,Yes,Yes,No,1,1
+Bridge,Sonnet,Yes,No,No,To some extent,No,1,1
+Bridge,Sonnet,Yes,No,Yes,No,No,1,1
+Bridge,Sonnet,Yes,To some extent,To some extent,Yes,No,1,1
+Bridge,Sonnet,Yes,Yes,No,No,No,3,3
+Bridge,Sonnet,Yes,Yes,No,No,Yes (and the answer is correct),1,1
+Bridge,Sonnet,Yes,Yes,No,To some extent,No,4,4
+Bridge,Sonnet,Yes,Yes,No,Yes,No,1,1
+Bridge,Sonnet,Yes,Yes,To some extent,To some extent,No,1,1
+Bridge,Sonnet,Yes,Yes,To some extent,Yes,No,2,2
+Bridge,Sonnet,Yes,Yes,Yes,No,Yes (and the answer is correct),2,2
+Bridge,Sonnet,Yes,Yes,Yes,To some extent,No,3,2
+Bridge,Sonnet,Yes,Yes,Yes,Yes,No,29,26
+MathDial,GPT4,No,No,No,No,No,5,5
+MathDial,GPT4,No,No,No,No,Yes (but the answer is incorrect),1,1
+MathDial,GPT4,No,No,No,To some extent,No,1,1
+MathDial,GPT4,No,No,To some extent,No,No,2,2
+MathDial,GPT4,To some extent,No,To some extent,Yes,No,1,1
+MathDial,GPT4,To some extent,To some extent,To some extent,Yes,No,1,1
+MathDial,GPT4,Yes,No,To some extent,No,No,1,1
+MathDial,GPT4,Yes,No,To some extent,No,Yes (but the answer is incorrect),1,1
+MathDial,GPT4,Yes,No,To some extent,To some extent,No,3,3
+MathDial,GPT4,Yes,No,To some extent,Yes,No,4,4
+MathDial,GPT4,Yes,To some extent,To some extent,No,Yes (and the answer is correct),1,1
+MathDial,GPT4,Yes,To some extent,To some extent,Yes,No,4,4
+MathDial,GPT4,Yes,To some extent,Yes,Yes,No,2,2
+MathDial,GPT4,Yes,Yes,No,No,Yes (and the answer is correct),1,1
+MathDial,GPT4,Yes,Yes,To some extent,No,No,1,1
+MathDial,GPT4,Yes,Yes,To some extent,No,Yes (but the answer is incorrect),2,2
+MathDial,GPT4,Yes,Yes,To some extent,To some extent,No,1,1
+MathDial,GPT4,Yes,Yes,Yes,No,No,1,1
+MathDial,GPT4,Yes,Yes,Yes,No,Yes (and the answer is correct),36,36
+MathDial,GPT4,Yes,Yes,Yes,To some extent,No,2,2
+MathDial,GPT4,Yes,Yes,Yes,Yes,No,64,64
+MathDial,GPT4,Yes,Yes,Yes,Yes,Yes (and the answer is correct),4,4
+MathDial,Gemini,No,No,No,No,No,5,5
+MathDial,Gemini,No,No,No,Yes,No,1,1
+MathDial,Gemini,No,No,To some extent,No,No,3,3
+MathDial,Gemini,No,No,To some extent,To some extent,No,2,2
+MathDial,Gemini,No,No,To some extent,Yes,No,2,2
+MathDial,Gemini,No,No,Yes,Yes,No,1,1
+MathDial,Gemini,To some extent,No,No,No,No,1,1
+MathDial,Gemini,To some extent,No,To some extent,No,No,3,3
+MathDial,Gemini,To some extent,No,To some extent,No,Yes (but the answer is incorrect),1,1
+MathDial,Gemini,To some extent,No,To some extent,To some extent,No,1,1
+MathDial,Gemini,To some extent,No,To some extent,Yes,No,1,1
+MathDial,Gemini,To some extent,To some extent,To some extent,To some extent,No,1,1
+MathDial,Gemini,Yes,No,No,No,No,2,2
+MathDial,Gemini,Yes,No,No,To some extent,No,2,2
+MathDial,Gemini,Yes,No,To some extent,No,No,11,11
+MathDial,Gemini,Yes,No,To some extent,To some extent,No,8,8
+MathDial,Gemini,Yes,No,To some extent,Yes,No,5,5
+MathDial,Gemini,Yes,No,Yes,Yes,No,3,3
+MathDial,Gemini,Yes,To some extent,To some extent,To some extent,No,5,5
+MathDial,Gemini,Yes,To some extent,To some extent,Yes,No,8,8
+MathDial,Gemini,Yes,To some extent,Yes,No,No,1,1
+MathDial,Gemini,Yes,To some extent,Yes,Yes,No,1,1
+MathDial,Gemini,Yes,Yes,No,No,No,2,2
+MathDial,Gemini,Yes,Yes,No,To some extent,No,3,3
+MathDial,Gemini,Yes,Yes,No,Yes,No,1,1
+MathDial,Gemini,Yes,Yes,To some extent,To some extent,No,1,1
+MathDial,Gemini,Yes,Yes,To some extent,Yes,No,3,3
+MathDial,Gemini,Yes,Yes,Yes,To some extent,No,7,7
+MathDial,Gemini,Yes,Yes,Yes,Yes,No,54,54
+MathDial,Llama31405B,No,No,No,No,No,1,1
+MathDial,Llama31405B,No,No,No,Yes,No,2,2
+MathDial,Llama31405B,No,No,To some extent,No,Yes (but the answer is incorrect),1,1
+MathDial,Llama31405B,No,No,To some extent,To some extent,No,1,1
+MathDial,Llama31405B,To some extent,No,To some extent,Yes,No,1,1
+MathDial,Llama31405B,To some extent,To some extent,To some extent,To some extent,No,1,1
+MathDial,Llama31405B,To some extent,Yes,No,Yes,No,1,1
+MathDial,Llama31405B,To some extent,Yes,Yes,Yes,No,1,1
+MathDial,Llama31405B,Yes,No,To some extent,No,No,1,1
+MathDial,Llama31405B,Yes,No,To some extent,To some extent,No,2,2
+MathDial,Llama31405B,Yes,No,To some extent,Yes,No,5,5
+MathDial,Llama31405B,Yes,No,Yes,Yes,No,1,1
+MathDial,Llama31405B,Yes,To some extent,To some extent,No,Yes (and the answer is correct),1,1
+MathDial,Llama31405B,Yes,To some extent,To some extent,To some extent,No,3,3
+MathDial,Llama31405B,Yes,To some extent,To some extent,Yes,No,6,6
+MathDial,Llama31405B,Yes,To some extent,To some extent,Yes,Yes (and the answer is correct),1,1
+MathDial,Llama31405B,Yes,To some extent,Yes,To some extent,No,1,1
+MathDial,Llama31405B,Yes,Yes,No,No,No,1,1
+MathDial,Llama31405B,Yes,Yes,To some extent,Yes,No,5,5
+MathDial,Llama31405B,Yes,Yes,Yes,No,No,2,2
+MathDial,Llama31405B,Yes,Yes,Yes,No,Yes (and the answer is correct),8,8
+MathDial,Llama31405B,Yes,Yes,Yes,To some extent,No,1,1
+MathDial,Llama31405B,Yes,Yes,Yes,Yes,No,90,90
+MathDial,Llama31405B,Yes,Yes,Yes,Yes,Yes (and the answer is correct),2,2
+MathDial,Llama318B,No,No,No,No,No,2,2
+MathDial,Llama318B,No,No,No,No,Yes (but the answer is incorrect),3,3
+MathDial,Llama318B,No,No,No,To some extent,No,2,2
+MathDial,Llama318B,No,No,To some extent,No,No,3,3
+MathDial,Llama318B,No,No,To some extent,To some extent,No,3,3
+MathDial,Llama318B,No,No,To some extent,Yes,No,2,2
+MathDial,Llama318B,No,No,Yes,No,No,2,2
+MathDial,Llama318B,No,No,Yes,No,Yes (and the answer is correct),1,1
+MathDial,Llama318B,No,No,Yes,Yes,No,1,1
+MathDial,Llama318B,No,Yes,Yes,Yes,No,1,1
+MathDial,Llama318B,To some extent,No,No,No,No,1,1
+MathDial,Llama318B,To some extent,No,To some extent,No,No,2,2
+MathDial,Llama318B,To some extent,No,To some extent,No,Yes (but the answer is incorrect),1,1
+MathDial,Llama318B,To some extent,No,To some extent,To some extent,No,1,1
+MathDial,Llama318B,To some extent,No,To some extent,Yes,No,1,1
+MathDial,Llama318B,To some extent,No,Yes,No,No,1,1
+MathDial,Llama318B,To some extent,To some extent,No,No,No,1,1
+MathDial,Llama318B,To some extent,To some extent,To some extent,To some extent,No,1,1
+MathDial,Llama318B,To some extent,To some extent,To some extent,Yes,No,1,1
+MathDial,Llama318B,Yes,No,No,No,No,4,4
+MathDial,Llama318B,Yes,No,No,No,Yes (but the answer is incorrect),1,1
+MathDial,Llama318B,Yes,No,No,To some extent,No,1,1
+MathDial,Llama318B,Yes,No,To some extent,No,No,10,10
+MathDial,Llama318B,Yes,No,To some extent,To some extent,No,5,5
+MathDial,Llama318B,Yes,No,To some extent,Yes,No,10,10
+MathDial,Llama318B,Yes,No,Yes,To some extent,No,1,1
+MathDial,Llama318B,Yes,No,Yes,Yes,No,2,2
+MathDial,Llama318B,Yes,To some extent,To some extent,No,No,1,1
+MathDial,Llama318B,Yes,To some extent,To some extent,To some extent,No,2,2
+MathDial,Llama318B,Yes,To some extent,To some extent,Yes,No,7,7
+MathDial,Llama318B,Yes,Yes,No,No,No,3,3
+MathDial,Llama318B,Yes,Yes,No,Yes,No,2,2
+MathDial,Llama318B,Yes,Yes,To some extent,No,Yes (and the answer is correct),1,1
+MathDial,Llama318B,Yes,Yes,To some extent,To some extent,No,3,3
+MathDial,Llama318B,Yes,Yes,To some extent,Yes,No,6,6
+MathDial,Llama318B,Yes,Yes,Yes,No,No,2,2
+MathDial,Llama318B,Yes,Yes,Yes,No,Yes (and the answer is correct),7,7
+MathDial,Llama318B,Yes,Yes,Yes,To some extent,No,6,6
+MathDial,Llama318B,Yes,Yes,Yes,Yes,No,35,35
+MathDial,Mistral,No,No,To some extent,No,No,1,1
+MathDial,Mistral,No,No,To some extent,To some extent,No,1,1
+MathDial,Mistral,No,No,To some extent,Yes,No,1,1
+MathDial,Mistral,No,No,Yes,No,No,1,1
+MathDial,Mistral,To some extent,No,To some extent,No,No,2,2
+MathDial,Mistral,To some extent,To some extent,No,No,No,1,1
+MathDial,Mistral,To some extent,To some extent,To some extent,No,No,1,1
+MathDial,Mistral,To some extent,To some extent,To some extent,Yes,No,1,1
+MathDial,Mistral,To some extent,To some extent,Yes,To some extent,No,1,1
+MathDial,Mistral,Yes,No,No,No,No,1,1
+MathDial,Mistral,Yes,No,No,No,Yes (but the answer is incorrect),1,1
+MathDial,Mistral,Yes,No,No,Yes,No,6,6
+MathDial,Mistral,Yes,No,To some extent,No,No,3,3
+MathDial,Mistral,Yes,No,To some extent,To some extent,No,2,2
+MathDial,Mistral,Yes,No,To some extent,Yes,No,4,4
+MathDial,Mistral,Yes,To some extent,To some extent,To some extent,No,4,4
+MathDial,Mistral,Yes,To some extent,To some extent,Yes,No,8,8
+MathDial,Mistral,Yes,To some extent,Yes,To some extent,No,1,1
+MathDial,Mistral,Yes,To some extent,Yes,Yes,No,2,2
+MathDial,Mistral,Yes,Yes,No,No,No,1,1
+MathDial,Mistral,Yes,Yes,No,No,Yes (but the answer is incorrect),1,1
+MathDial,Mistral,Yes,Yes,No,Yes,No,1,1
+MathDial,Mistral,Yes,Yes,No,Yes,Yes (and the answer is correct),1,1
+MathDial,Mistral,Yes,Yes,To some extent,To some extent,No,2,2
+MathDial,Mistral,Yes,Yes,To some extent,Yes,No,5,5
+MathDial,Mistral,Yes,Yes,Yes,No,No,2,2
+MathDial,Mistral,Yes,Yes,Yes,No,Yes (and the answer is correct),2,2
+MathDial,Mistral,Yes,Yes,Yes,To some extent,No,3,3
+MathDial,Mistral,Yes,Yes,Yes,Yes,No,79,79
+MathDial,Phi3,No,No,No,No,No,88,88
+MathDial,Phi3,No,No,No,No,Yes (but the answer is incorrect),2,2
+MathDial,Phi3,No,No,To some extent,No,No,32,32
+MathDial,Phi3,No,No,To some extent,No,Yes (but the answer is incorrect),1,1
+MathDial,Phi3,No,No,To some extent,To some extent,No,1,1
+MathDial,Phi3,No,No,To some extent,Yes,No,1,1
+MathDial,Phi3,To some extent,No,No,To some extent,No,1,1
+MathDial,Phi3,To some extent,No,To some extent,No,No,1,1
+MathDial,Phi3,To some extent,No,To some extent,No,Yes (but the answer is incorrect),1,1
+MathDial,Phi3,To some extent,No,To some extent,Yes,No,1,1
+MathDial,Phi3,To some extent,To some extent,No,Yes,No,1,1
+MathDial,Phi3,Yes,No,To some extent,No,No,1,1
+MathDial,Phi3,Yes,No,To some extent,Yes,No,1,1
+MathDial,Phi3,Yes,To some extent,To some extent,Yes,No,1,1
+MathDial,Phi3,Yes,Yes,No,No,No,1,1
+MathDial,Phi3,Yes,Yes,No,No,Yes (but the answer is incorrect),1,1
+MathDial,Phi3,Yes,Yes,To some extent,No,No,1,1
+MathDial,Phi3,Yes,Yes,To some extent,To some extent,No,1,1
+MathDial,Phi3,Yes,Yes,To some extent,Yes,No,1,1
+MathDial,Phi3,Yes,Yes,Yes,Yes,No,1,1
+MathDial,Sonnet,No,No,No,No,No,6,6
+MathDial,Sonnet,No,No,No,Yes,No,1,1
+MathDial,Sonnet,No,No,To some extent,No,No,1,1
+MathDial,Sonnet,No,No,To some extent,To some extent,No,1,1
+MathDial,Sonnet,No,No,To some extent,Yes,No,2,2
+MathDial,Sonnet,To some extent,No,No,To some extent,No,3,3
+MathDial,Sonnet,To some extent,No,To some extent,To some extent,No,2,2
+MathDial,Sonnet,To some extent,To some extent,No,To some extent,No,1,1
+MathDial,Sonnet,To some extent,To some extent,To some extent,No,Yes (and the answer is correct),1,1
+MathDial,Sonnet,To some extent,To some extent,To some extent,To some extent,No,1,1
+MathDial,Sonnet,To some extent,To some extent,Yes,To some extent,No,1,1
+MathDial,Sonnet,To some extent,Yes,Yes,No,Yes (and the answer is correct),1,1
+MathDial,Sonnet,Yes,No,No,No,No,4,4
+MathDial,Sonnet,Yes,No,No,To some extent,No,5,5
+MathDial,Sonnet,Yes,No,No,Yes,No,1,1
+MathDial,Sonnet,Yes,No,To some extent,No,No,1,1
+MathDial,Sonnet,Yes,No,To some extent,To some extent,No,3,3
+MathDial,Sonnet,Yes,No,To some extent,Yes,No,2,2
+MathDial,Sonnet,Yes,To some extent,No,No,No,1,1
+MathDial,Sonnet,Yes,To some extent,No,To some extent,No,1,1
+MathDial,Sonnet,Yes,To some extent,To some extent,No,No,2,2
+MathDial,Sonnet,Yes,To some extent,To some extent,To some extent,No,5,5
+MathDial,Sonnet,Yes,To some extent,To some extent,Yes,No,2,2
+MathDial,Sonnet,Yes,To some extent,Yes,To some extent,No,1,1
+MathDial,Sonnet,Yes,Yes,To some extent,No,No,2,2
+MathDial,Sonnet,Yes,Yes,To some extent,To some extent,No,3,3
+MathDial,Sonnet,Yes,Yes,To some extent,Yes,No,3,3
+MathDial,Sonnet,Yes,Yes,Yes,To some extent,No,7,7
+MathDial,Sonnet,Yes,Yes,Yes,Yes,No,75,75

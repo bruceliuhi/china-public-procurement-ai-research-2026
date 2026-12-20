@@ -1,0 +1,30 @@
+a|复旦大学工会法规库转载全国人大常委会|中华人民共和国高等教育法（2018年修正）|2018-12-29|复旦大学官网|https://gonghui.fudan.edu.cn/77/92/c52371a751506/page.htm
+b|贵州财经大学教务处转载全国人大常委会|中华人民共和国学位法全文及解读|2024-04-26|贵州财经大学教务处|https://jwc.gufe.edu.cn/info/1049/1567.htm
+c|北京市人大常委会转载中国人大网|学位法草案提交审议与人工智能代写论文学术不端撤销学位条款说明|2023-08-29|北京市人大常委会官网|https://www.bjrd.gov.cn/xwzx/fzlt/202308/t20230829_3234805.html
+d|国家统计局|中华人民共和国2024年国民经济和社会发展统计公报|2025-02-28|国家统计局官网|https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html
+e|国家统计局|中华人民共和国2025年国民经济和社会发展统计公报|2026-02-28|国家统计局官网|https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+f|河南科技学院发展规划处转载教育部|2024年全国高等教育事业发展统计主要结果发布|2025-06-12|河南科技学院官网|https://ghc.hist.edu.cn/info/1149/3171.htm
+g|中国教育在线学术桥转载教育部|2025年全国教育事业发展统计公报全文|2026-07-07|学术桥高等教育资讯专栏|https://www.acabridge.cn/news/202607/t20260707_2753420.shtml
+h|江苏科技大学教务处转载教育部|教育部关于一流本科课程建设的实施意见（教高〔2019〕8号）|2019-12-30|江苏科技大学教务处|https://jwc.just.edu.cn/2024/0412/c5719a341991/page.htm
+i|河海大学|河海大学深入落实教授为本科生上课的管理办法（试行）（河海校科教〔2021〕15号）|2021-04-16|河海大学教务处|https://jwc.hhu.edu.cn/_upload/article/files/ff/02/0fc1aa3d4ec9a9c7254845d67f40/8d3f2470-ccf8-4da3-976e-d3b96bf44c67.pdf
+j|宁夏大学本科生院|教育部人工智能加高等教育应用场景典型案例汇编分享|2024-11|宁夏大学本科生院|https://bksy.nxu.edu.cn/info/1009/3910.htm
+k|首都经济贸易大学研究生院|关于在研究生学位论文与实践成果中规范使用人工智能工具的通知|2026-11-13|首都经济贸易大学官网|https://yjs.cueb.edu.cn/old/xkxw/tzggx/d1ddd956bdec413ba045e46e8ad7450d.htm
+l|王霁霞、刘诗姣|学位法框架下学位论文撰写中生成式人工智能应用的合规性研究|2024-12-31|学位与研究生教育官网|http://www.adge.edu.cn/ch/reader/view_news.aspx?id=20241231090451001
+m|复旦大学教务处|复旦大学2022至2023学年本科教学质量报告|2023-12|复旦大学教务处|https://jwc.fudan.edu.cn/_upload/article/files/7c/5a/9e9085784cfc93a69778bee043c0/39c2298f-d68f-4156-af2e-40527a5589a0.pdf
+n|东北大学信息公开网|东北大学本科教学质量报告支撑数据表|2024|东北大学信息公开网|http://info.neu.edu.cn/_upload/article/files/79/cf/7bd6b1c54680a27de43c0701c22d/7e0a60f6-6b65-4550-af38-b296ef2385d1.pdf
+o|电子科技大学信息公开网|主讲本科课程的教授占教授总数的比例与教授授本科课程占课程总门次数的比例|2024-12-04|电子科技大学信息公开网|https://xxgkw.uestc.edu.cn/xxgkml/jxzlxx/zjbkkcdjszjszsdbl_jssbkkczkczmcsdbl.htm
+p|南昌大学教务处|2024至2025学年度主讲本科课程教授占比与教授授课门次占比公示|2025|南昌大学教务处|http://jwc.ncu.edu.cn/Undergraduate.jsp?urltype=news.NewsContentUrl&wbtreeid=1461&wbnewsid=57871
+q|武汉科技大学信息公开网|武汉科技大学本科教学质量报告及课堂教学规模统计表|2022-12|武汉科技大学信息公开网|https://xxgk.wust.edu.cn/_mediafile/xxgk/_upload/article/files/fd/a4/8391a62f48dfbdcaa9b7d696991d/003f07b1-607d-48d2-8ffa-006784a2685a.pdf
+r|河北金融学院|河北金融学院2023至2024学年本科教学质量报告|2024-12-17|河北金融学院官网|https://www.hbfu.edu.cn/wwwfile/newsimg/20241217084000032.pdf
+s|黄山学院教务处|黄山学院2023至2024学年本科教学质量报告|2024-12|黄山学院教务处|https://jw.hsu.edu.cn/_upload/article/files/f8/57/4ea48efb4f3781c76320c4994915/e8fecd85-452f-4188-8ea1-156b0c9309df.pdf
+t|安徽信息工程学院教务处|安徽信息工程学院2024至2025学年本科教学质量报告|2025-12|安徽信息工程学院教务处|https://dean.aiit.edu.cn/infoFile_download?id=184312&index=0
+u|上海工程技术大学管理学院|旅游管理专业2024至2025学年本科教学质量报告|2026-11|上海工程技术大学管理学院|https://cm.sues.edu.cn/_upload/article/files/99/63/9cca9e1741d0a1f3dc59d3d0eb44/4cd466af-ac13-4e43-9b9b-8a690aaf5e8e.docx
+v|山东大学招标采购管理中心|山东大学智慧学习创新中心（教学系统）项目公开招标文件（SDJDHD20250315-B027）|2025-11|山东大学招标采购网|http://www.cgw.sdu.edu.cn/zb/cms/contentwh/download.htm?attachmentid=06c391814a4548e5b2293f22f2585383
+w|上海海事大学信息公开网|上海海事大学课程知识图谱加AI助教智能教学应用模块服务项目招标公告（SHZC202521121）|2025-10-27|上海海事大学信息公开网|https://info.shmtu.edu.cn/2025/1027/c9560a281157/page.htm
+x|深圳大学招投标管理中心|电子信息器件设计与应用智慧课程建设项目采购成交信息公开|2025-11-21|深圳大学招投标管理中心|https://bidding.szu.edu.cn/info/1023/334789.htm
+y|宣城市公共资源交易中心|宣城职业技术学院2026年AI智慧课程数智资源建设及一体化服务竞争性谈判文件（XCS-CG-TP-2026008）|2026-07|宣城市公共资源交易监管网|https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=0a0f2501-bad9-47b3-bf2b-a4b9aa663788&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a
+z|Scott Freeman等（美国科学院院刊）|Active learning increases student performance in science engineering and mathematics（PMC4060654）|2014-06-10|欧洲生物信息研究所文献库|https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1319030111&resultType=core&format=json
+aa|Louis Deslauriers等（哈佛大学物理系）|Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom（PMC6765278）|2019-09-24|欧洲生物信息研究所文献库|https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1821936116&resultType=core&format=json
+ab|Rongxin Liu、David J. Malan等（哈佛大学）|Teaching CS50 with AI Leveraging Generative Artificial Intelligence in Computer Science Education（SIGCSE 2024）|2024-03|哈佛大学计算机系公开论文库|https://cs.harvard.edu/malan/publications/V1fp0567-liu.pdf
+ac|Sunjun Kweon、Edward Choi等（韩国科学技术院）|A Large-Scale Real-World Evaluation of an LLM-Based Virtual Teaching Assistant（arXiv 2506.17363）|2025-06-20|康奈尔大学arXiv预印本库|https://arxiv.org/pdf/2506.17363
+ad|Sunny Yu、Dan Jurafsky等（斯坦福大学与麻省理工学院）|Cognitive offloading and the speedup illusion in human-AI interaction（arXiv 2605.23177；并参2607.19371与2607.15738）|2026-05-22|康奈尔大学arXiv预印本库|https://arxiv.org/pdf/2605.23177
