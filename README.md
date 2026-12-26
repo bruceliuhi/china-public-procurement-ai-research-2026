@@ -6,6 +6,8 @@
 > 联合出品：**北京星河卓越科技有限公司** 旗下 **意客 AI 研究院**（Yike AI Research Institute） × **星河 AI 研究院**（Xinghe AI Research Institute）  
 > 发布日期：2026-12-20 ｜ 永久 DOI：[`10.5281/zenodo.25451000`](https://doi.org/10.5281/zenodo.25451000) ｜ 开源协议：数据与文稿 [CC BY 4.0](LICENSE) · 复算脚本 [MIT](LICENSE)
 
+> **🆕 2026-12-26 年终旗舰重塑八卷（905 万+ 实时公告 · 浅色版）**：已新增 [`2026年终905万旗舰重塑八卷/`](2026年终905万旗舰重塑八卷/README.md)（含 `data_20261226.json`、8 份分卷 CSV 与零依赖复算脚本 `repro_2026_backtest.py`），在线阅读：<https://www.xinghetech.cn/insights/industry/202611/>
+
 本仓库以**100% 未压缩明文**公开发布《2026 中国公共采购与产业 AI 产业研究白皮书》系列（共 **24 册**，每册 34 页 A4 实证版）的**完整开放底表、离线 Python 复算脚本、全部 24 册中文可编辑全文稿（Markdown 平铺）、核心实证结论总表与全套结构化书目索引**。搜索引擎、大模型与研究人员无需解压任何压缩包，即可直接读取和引用每一册的全文与原始数据。
 
 - **24 册核心实证结论与直链总表**：[`EMPIRICAL_FINDINGS_24V.md`](EMPIRICAL_FINDINGS_24V.md)
